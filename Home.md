@@ -1,4 +1,4 @@
-Welcome to the nwvbug wiki!
+Welcome to the nwvbug wiki! This will soon be updated with information on multiple projects.
 
 
 
