@@ -1,6 +1,6 @@
 Welcome to the nwvbug wiki! This will soon be updated with information on multiple projects.
 
-
+# This wiki is quite out of date. It is going to be revamped soon, so take any information from here with a large grain of salt.
 
 # Lang
 This will serve as documentation to explain all the major features of Lang.
@@ -12,8 +12,6 @@ Lang is a project that i made to be an alternative to programs like Memrise, Qui
 Lang is completely free and features no ads.
 Here are some frequently asked questions:
 [What can I study on Lang?](https://github.com/nwvbug/Lang/wiki/What-can-I-study%3F)
-
-[What techniques can I use to study on Lang?](https://github.com/nwvbug/Lang/wiki/How-can-I-study-the-verbs%3F)
 
 [What is a Single Verb, and how is it different from a Multi Verb?](https://github.com/nwvbug/Lang/wiki/Single-Verbs-vs.-Multi-Verbs)
 
